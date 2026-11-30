@@ -1,3 +1,9 @@
+<div align="center">
+  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+</div>
+
+###
+
 <h1 align="center">Hi, I'm Aryan Suwalka</h1>
 
 <p align="center">
@@ -9,7 +15,8 @@
   <a href="mailto:aryansuwalka1304@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
----
+###
+
 
 ## About me
 
@@ -81,3 +88,7 @@ Naive Bayes classifier with TF-IDF features.
 ## Top languages
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AryanSuwalka&theme=nightowl&hide_border=true&layout=compact)
+
+## 🏆 GitHub Trophies
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=AryanSuwalka&theme=radical)
