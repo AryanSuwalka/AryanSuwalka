@@ -1,81 +1,83 @@
-<div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+<h1 align="center">Hi, I'm Aryan Suwalka</h1>
 
-###
+<p align="center">
+  Backend developer from Jaipur. I work with Python, Django and Salesforce (Apex, LWC), and I build RAG systems on the side.
+</p>
 
-<div align="center">
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/aryan_suwalka_t) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/AryanSuwalka13) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aryansuwalka1304@gmail.com) 
-
-
-</div>
-
-###
-
-
-# 👋 Hey, I'm [Aryan Suwalka]
-
-### B.Tech CSE @ [JECRC Foundation] | Building Intelligent Solutions with Data & AI
+<p align="center">
+  <a href="https://linkedin.com/in/aryansuwalka13"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:aryansuwalka1304@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 ---
 
-## About Me
+## About me
 
-I'm a Computer Science Engineering student with a strong interest in Machine Learning, Deep Learning, NLP, and Generative AI.  
-I enjoy building projects that combine data analysis, visualization, and AI models to create real-world impact.
+I finished my B.Tech in CSE at JECRC in 2026. Before that I spent about seven months at Cyntexa building client projects on Salesforce: Apex triggers and async jobs, custom REST APIs, Lightning Web Components, and integrations with Stripe, Razorpay, Twilio and GitHub.
 
-- Exploring Data Science and Machine Learning.
-- ⚙️ L
-- Skilled in Data Analytics & Visualization
-- Strengthening C++ + DSA fundamentals
-- ✍️ Motto: "Even if you are not the genius, you can beat the geniuses."
+These days most of my time goes into Python backend work. I'm currently building PrepMate, an interview-prep API with Django REST Framework and PostgreSQL.
+
+- Currently building: PrepMate (Django REST Framework, PostgreSQL, Docker)
+- Currently learning: deployment, caching and system design
+- Looking for: backend or Python developer roles, Salesforce developer roles, and AI engineering roles that involve RAG or agents
+- Motto: "Even if you are not the genius, you can beat the geniuses."
 
 ---
 
-## 💻 Tech Stack
+## Tech stack
 
-| Category | Technologies |
+| | |
 | --- | --- |
-| Languages | Python, C/C++ |
-| Machine Learning | Scikit-learn, XGBoost, LightGBM, CatBoost |
-| Deep Learning | TensorFlow, PyTorch, Keras |
-| NLP / GenAI | NLTK, HuggingFace |
-| Data Analysis & Viz | NumPy, Pandas, Matplotlib, Seaborn, Plotly |
-| Web Development | HTML, CSS, JavaScript, React.js, MongoDB, Next.JS |
-| Deployment | FastAPI, Streamlit |
-| Tools | Git, GitHub, Jupyter, VS Code |
+| Languages | Python, JavaScript, C/C++, SQL, Apex |
+| Backend | Django, Django REST Framework, FastAPI, REST APIs, JWT, Webhooks |
+| Database | PostgreSQL |
+| Salesforce | Apex, SOQL/SOSL, Lightning Web Components, Flows, Agentforce |
+| AI | RAG, LangChain, LangGraph, MCP, ChromaDB, Qdrant, RAGAS |
+| Tools | Docker, Git, GitHub, Postman, Pytest, Swagger/OpenAPI |
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### Churn Prediction Model
-- Developed ML models in Python to predict telecom customer churn using **Logistic Regression & Random Forests**  
-- Performed EDA, feature engineering, hyperparameter tuning, and visualization with **Pandas & Seaborn**  
-- Optimized model performance for actionable market insights  
-
-- Tech Stack: Python, Pandas, Scikit-learn, Matplotlib, Seaborn
-- [Explore on GitHub](#)
-
-### Book Recommender System
-- Built a hybrid recommender system (content-based & collaborative filtering) using **Python & Scikit-learn**  
-- Processed large datasets with **Pandas** and implemented similarity-based recommendation logic  
-- Developed a **Flask web app** for an interactive user interface
-
-- Tech Stack: Python, Pandas, Scikit-learn, Feature Engineering
-- [Explore on GitHub](#)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![DRF](https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-## 📊 Language Stats
+## Projects
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=aryansuwalka&theme=nightowl&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+### PrepMate: interview preparation API
+A backend for practicing interview questions. Users log in with JWT, run practice sessions, submit answers and get scored feedback. Each user can only see their own sessions and answers.
+- Django REST Framework, PostgreSQL, Docker, Pytest, Swagger docs
+- Filtering, search and pagination on the question bank
+- Answers are scored through the Groq API and the feedback is saved with the session
+- [Repo](https://github.com/AryanSuwalka/REPLACE-WITH-REPO-NAME)
+
+### Document Q&A with RAG evaluation
+Answers questions over PDFs and cites the source pages.
+- Hybrid BM25 and dense retrieval with reranking
+- Tested against a golden question set, with an LLM judge scoring faithfulness, relevancy and correctness
+- [Repo](https://github.com/AryanSuwalka/REPLACE-WITH-REPO-NAME)
+
+### B2B sales, inventory and shipment system (Salesforce)
+Order management with role-based access, tiered discount approvals and Apex triggers that block overselling.
+- Two LWCs: a product explorer and a multi-step shipment wizard
+- Agentforce assistant for product and stock questions
+- [Repo](https://github.com/AryanSuwalka/REPLACE-WITH-REPO-NAME)
+
+### SMS spam detection
+Naive Bayes classifier with TF-IDF features.
+- [Repo](https://github.com/AryanSuwalka/REPLACE-WITH-REPO-NAME)
 
 ---
 
-## 🏆 GitHub Trophies
+## Top languages
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=AryanSuwalka&theme=radical)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AryanSuwalka&theme=nightowl&hide_border=true&layout=compact)
